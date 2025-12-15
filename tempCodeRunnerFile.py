@@ -1,0 +1,1 @@
+/* Warna teks gelap */
